@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prakhar Verma - Full Stack Developer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">PV</div>
+                <ul class="nav-links">
+                    <li><a href="#home">home</a></li>
+                    <li><a href="#about">about</a></li>
+                    <li><a href="#projects">projects</a></li>
+                    <li><a href="#skills">skills</a></li>
+                    <li><a href="#contact">contact</a></li>
+                </ul>
+                <div class="theme-toggle">
+                    <button id="themeBtn"><i class="fas fa-moon"></i></button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">hey, i'm <span class="gradient-text">prakhar</span></h1>
+                    <p class="hero-subtitle">full stack developer • creative coder • tech enthusiast</p>
+                    <p class="hero-description">crafting beautiful, scalable web experiences that make an impact. building the future, one line of code at a time.</p>
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn btn-primary">view my work</a>
+                        <a href="#contact" class="btn btn-secondary">let's talk</a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <h3>50+</h3>
+                            <p>projects completed</p>
+                        </div>
+                        <div class="stat">
+                            <h3>100+</h3>
+                            <p>happy clients</p>
+                        </div>
+                        <div class="stat">
+                            <h3>5+</h3>
+                            <p>years experience</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="gradient-circle"></div>
+                    <div class="code-block">
+                        <p>&lt;code&gt;</p>
+                        <p>const developer = {</p>
+                        <p>  name: "Prakhar",</p>
+                        <p>  passion: "innovation",</p>
+                        <p>  skills: ["React", "Node", "Web3"]</p>
+                        <p>}</p>
+                        <p>&lt;/code&gt;</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">about me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>i'm prakhar verma, a passionate full-stack developer with 5+ years of experience building high-performance web applications. i specialize in creating user-centric solutions that combine elegant design with robust backend architecture.</p>
+                    
+                    <p>my journey in tech started with a curiosity about how things work, which evolved into a commitment to building products that solve real-world problems. i've worked with startups, scale-ups, and enterprises, delivering solutions that increased revenue, improved user engagement, and scaled to millions of users.</p>
+                    
+                    <h3>what i do best</h3>
+                    <ul class="about-list">
+                        <li>🎨 design beautiful, responsive UIs with modern frameworks</li>
+                        <li>⚙️ build scalable backend systems and APIs</li>
+                        <li>🔗 develop full-stack applications from concept to deployment</li>
+                        <li>📱 optimize performance and user experience</li>
+                        <li>🚀 deploy and maintain cloud-based solutions</li>
+                        <li>💡 innovate with emerging technologies (Web3, AI, serverless)</li>
+                    </ul>
+                    
+                    <p>when i'm not coding, you'll find me exploring new technologies, contributing to open-source, or sharing knowledge with the dev community. i believe in continuous learning and pushing the boundaries of what's possible on the web.</p>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">featured projects</h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="image-placeholder"></div>
+                    </div>
+                    <div class="project-content">
+                        <h3>TechVenture - SaaS Platform</h3>
+                        <p>A comprehensive project management and collaboration platform designed for remote teams. Features real-time collaboration, AI-powered task suggestions, and advanced analytics.</p>
+                        <div class="project-tags">
+                            <span class="tag">React.js</span>
+                            <span class="tag">Node.js</span>
+                            <span class="tag">MongoDB</span>
+                            <span class="tag">WebSocket</span>
+                            <span class="tag">AWS</span>
+                        </div>
+                        <div class="project-stats">
+                            <span>📈 500K+ users</span>
+                            <span>⭐ 4.9/5 rating</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">live demo →</a>
+                            <a href="#" class="project-link">github →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="image-placeholder"></div>
+                    </div>
+                    <div class="project-content">
+                        <h3>NFTGallery - Web3 Platform</h3>
+                        <p>A decentralized NFT marketplace built on blockchain technology. Enables artists to mint, sell, and auction digital assets with smart contracts and wallet integration.</p>
+                        <div class="project-tags">
+                            <span class="tag">Web3.js</span>
+                            <span class="tag">Solidity</span>
+                            <span class="tag">Next.js</span>
+                            <span class="tag">Ethereum</span>
+                            <span class="tag">IPFS</span>
+                        </div>
+                        <div class="project-stats">
+                            <span>💰 $2M+ traded</span>
+                            <span>🎨 10K+ artists</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">live demo →</a>
+                            <a href="#" class="project-link">github →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="image-placeholder"></div>
+                    </div>
+                    <div class="project-content">
+                        <h3>HealthSync - Healthcare App</h3>
+                        <p>An intelligent healthcare management system connecting patients with doctors. Features telemedicine, appointment scheduling, prescription management, and health analytics.</p>
+                        <div class="project-tags">
+                            <span class="tag">React Native</span>
+                            <span class="tag">Express.js</span>
+                            <span class="tag">PostgreSQL</span>
+                            <span class="tag">Firebase</span>
+                            <span class="tag">AI/ML</span>
+                        </div>
+                        <div class="project-stats">
+                            <span>👥 250K+ users</span>
+                            <span>🏥 500+ doctors</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">live demo →</a>
+                            <a href="#" class="project-link">github →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="image-placeholder"></div>
+                    </div>
+                    <div class="project-content">
+                        <h3>DataViz - Analytics Dashboard</h3>
+                        <p>Enterprise analytics dashboard for real-time data visualization and business intelligence. Includes custom visualizations, predictive analytics, and automated reporting.</p>
+                        <div class="project-tags">
+                            <span class="tag">Vue.js</span>
+                            <span class="tag">D3.js</span>
+                            <span class="tag">Python</span>
+                            <span class="tag">PostgreSQL</span>
+                            <span class="tag">Docker</span>
+                        </div>
+                        <div class="project-stats">
+                            <span>📊 1M+ data points</span>
+                            <span>🏢 50+ enterprises</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">live demo →</a>
+                            <a href="#" class="project-link">github →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="image-placeholder"></div>
+                    </div>
+                    <div class="project-content">
+                        <h3>EcomFlow - E-commerce Platform</h3>
+                        <p>High-performance e-commerce platform with AI recommendations and dynamic pricing. Handles millions of transactions with optimized search and checkout experience.</p>
+                        <div class="project-tags">
+                            <span class="tag">Next.js</span>
+                            <span class="tag">Node.js</span>
+                            <span class="tag">Stripe API</span>
+                            <span class="tag">ElasticSearch</span>
+                            <span class="tag">Redis</span>
+                        </div>
+                        <div class="project-stats">
+                            <span>🛒 $50M+ GMV</span>
+                            <span>⚡ 99.99% uptime</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">live demo →</a>
+                            <a href="#" class="project-link">github →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="image-placeholder"></div>
+                    </div>
+                    <div class="project-content">
+                        <h3>AIChat - AI Assistant Platform</h3>
+                        <p>Intelligent chatbot platform powered by OpenAI APIs. Features multi-language support, context awareness, and custom training capabilities for enterprises.</p>
+                        <div class="project-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">OpenAI API</span>
+                            <span class="tag">FastAPI</span>
+                            <span class="tag">Vector DB</span>
+                            <span class="tag">GCP</span>
+                        </div>
+                        <div class="project-stats">
+                            <span>🤖 1M+ conversations</span>
+                            <span>🌍 50+ languages</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">live demo →</a>
+                            <a href="#" class="project-link">github →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">technical skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Frontend</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">React.js</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Next.js</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 92%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Vue.js</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">TypeScript</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Tailwind CSS</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 93%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Backend</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">Node.js</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 94%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Express.js</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 92%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Python</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 88%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">FastAPI</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 86%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">GraphQL</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 87%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Databases</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">MongoDB</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 91%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">PostgreSQL</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Redis</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 89%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Firebase</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">ElasticSearch</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 82%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>DevOps & Cloud</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">AWS</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 89%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Docker</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 87%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Kubernetes</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 84%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">CI/CD</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 86%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">GCP</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 81%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Specializations</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">Web3 & Blockchain</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 83%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">AI/ML Integration</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">System Design</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 88%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">API Design</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 91%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Performance Optimization</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 89%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="experience">
+        <div class="container">
+            <h2 class="section-title">experience</h2>
+            <div class="experience-timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>Senior Full Stack Developer</h3>
+                        <p class="company">TechVenture Inc. <span class="duration">2023 - Present</span></p>
+                        <p>Leading a team of 8 developers building enterprise solutions. Architected microservices infrastructure handling 1M+ daily requests. Implemented real-time collaboration features using WebSockets and optimized database queries resulting in 60% performance improvement.</p>
+                        <ul class="experience-list">
+                            <li>Led development of SaaS platform serving 500K+ users</li>
+                            <li>Designed and implemented scalable backend architecture</li>
+                            <li>Mentored junior developers and conducted code reviews</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>Full Stack Developer</h3>
+                        <p class="company">InnovateLabs <span class="duration">2021 - 2023</span></p>
+                        <p>Developed and maintained multiple client-facing applications using React and Node.js. Increased user engagement by 45% through UI/UX improvements. Implemented automated testing achieving 85% code coverage.</p>
+                        <ul class="experience-list">
+                            <li>Built 12+ web applications from scratch</li>
+                            <li>Optimized application performance reducing load time by 50%</li>
+                            <li>Implemented CI/CD pipeline using GitHub Actions and Docker</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>Junior Web Developer</h3>
+                        <p class="company">StartupHub <span class="duration">2019 - 2021</span></p>
+                        <p>Started my career building responsive web applications and learning full-stack development. Collaborated with designers to implement pixel-perfect UIs. Contributed to multiple startup projects that received funding.</p>
+                        <ul class="experience-list">
+                            <li>Developed frontend features using vanilla JavaScript and jQuery</li>
+                            <li>Assisted in backend API development with Node.js</li>
+                            <li>Improved website performance and SEO optimization</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">let's work together</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <p>i'm always interested in hearing about new projects and opportunities. whether you have a question or just want to say hi, feel free to reach out!</p>
+                    
+                    <div class="contact-details">
+                        <div class="detail">
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:prakharnva@gmail.com">prakharnva@gmail.com</a>
+                        </div>
+                        <div class="detail">
+                            <i class="fas fa-phone"></i>
+                            <a href="tel:+919876543210">+91 9876543210</a>
+                        </div>
+                        <div class="detail">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>New Delhi, India</span>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="https://github.com/mrxverma" class="social-link" title="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://linkedin.com/in/prakhar" class="social-link" title="LinkedIn">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="https://twitter.com/prakhar_dev" class="social-link" title="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="https://instagram.com/prakhar.dev" class="social-link" title="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="your name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="your email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" placeholder="subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="your message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">send message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Prakhar Verma. all rights reserved. built with <span class="heart">❤️</span> by prakhar</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
